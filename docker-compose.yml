@@ -1,0 +1,6 @@
+version: '3.8'
+
+services:
+  # Adicione aqui dependências locais se necessário
+  # Por exemplo, Redis, PostgreSQL, etc.
+  # Por enquanto, deixamos vazio pois o projeto é limpo
